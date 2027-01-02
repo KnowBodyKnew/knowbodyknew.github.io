@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Know Body Knew Uploader: desktop app</title>
+<meta name="description" content="Know Body Knew Uploader is a desktop app that sends the Know Body Knew channel's own health videos to its TikTok account as drafts.">
+<link rel="icon" href="/logo.png">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1a1d);--ink:light-dark(#0f2a33,#eef5f4);--soft:light-dark(#4d6168,#b8c9cc);--card:light-dark(#f2f7f6,#17282d);--teal:#0f4c5c;--sun:#ffc94a}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 system-ui,sans-serif}
+header{background:var(--teal);color:#fff;padding:48px 20px 44px}
+.wrap{max-width:860px;margin:0 auto}
+.brand{display:flex;align-items:center;gap:14px;margin-bottom:22px;font-weight:700}
+.brand img{width:52px;height:52px;border-radius:50%;border:3px solid #fff}
+h1{font-size:clamp(34px,6vw,52px);line-height:1.05;margin:0 0 14px}
+header p{margin:0;font-size:19px;max-width:640px}
+.tag{display:inline-block;margin-top:22px;background:var(--sun);color:#0f2a33;padding:8px 16px;border-radius:999px;font-weight:700;font-size:15px}
+main{padding:12px 20px 56px}
+h2{font-size:28px;line-height:1.15;margin:48px 0 14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}
+.card{background:var(--card);border-radius:16px;padding:18px 20px}
+.card h3{margin:0 0 6px;font-size:18px}
+.card p{margin:0;color:var(--soft)}
+ol.steps{counter-reset:s;list-style:none;padding:0;margin:0;display:grid;gap:12px}
+ol.steps li{counter-increment:s;background:var(--card);border-radius:16px;padding:16px 20px 16px 64px;position:relative}
+ol.steps li::before{content:counter(s);position:absolute;left:18px;top:14px;width:32px;height:32px;border-radius:50%;background:var(--teal);color:#fff;display:grid;place-items:center;font-weight:700}
+table{width:100%;border-collapse:collapse;background:var(--card);border-radius:16px;overflow:hidden}
+th,td{text-align:left;padding:12px 16px;vertical-align:top;border-bottom:1px solid light-dark(#dde8e6,#24383e)}
+tr:last-child td{border-bottom:0}
+code{font-size:15px}
+footer{border-top:1px solid light-dark(#dde8e6,#24383e);padding:24px 20px 40px;font-size:15px;color:var(--soft)}
+footer nav{display:flex;gap:18px;flex-wrap:wrap;margin-bottom:8px}
+a{color:inherit}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<div class="brand"><img src="/logo.png" alt="">Know Body Knew</div>
+<h1>Know Body Knew Uploader</h1>
+<p>A desktop app for Windows that sends the Know Body Knew channel's own short health videos to its TikTok account as drafts. The owner then reviews each draft in the TikTok app and decides what to post.</p>
+<span class="tag">Desktop app · Windows · Used by the channel owner only</span>
+</div></header>
+
+<main class="wrap">
+
+<h2>What it does</h2>
+<div class="grid">
+<div class="card"><h3>Sign in with TikTok</h3><p>The owner connects the channel's TikTok account once with TikTok Login Kit. No password is ever typed into the app.</p></div>
+<div class="card"><h3>Upload as drafts</h3><p>Finished videos are sent to the account's TikTok inbox with the Content Posting API. Nothing is posted publicly by the app.</p></div>
+<div class="card"><h3>Owner stays in control</h3><p>Each draft is opened in the TikTok app, where the owner adds the caption, turns on the AI-generated label and chooses when to post.</p></div>
+<div class="card"><h3>Upload status</h3><p>The app checks each upload until TikTok confirms it reached the inbox, and reports any error in plain words.</p></div>
+</div>
+
+<h2>How it works</h2>
+<ol class="steps">
+<li>The channel produces a series of short health videos on the owner's computer.</li>
+<li>The owner runs the uploader and signs in with TikTok. A browser window opens TikTok's own login and consent screen.</li>
+<li>The uploader sends the chosen videos to TikTok and waits until each one shows up in the TikTok inbox.</li>
+<li>The owner gets a notification in the TikTok app, opens each draft, edits it and posts it.</li>
+</ol>
+
+<h2>TikTok permissions</h2>
+<table>
+<tr><th>Product / scope</th><th>Why the app needs it</th></tr>
+<tr><td>Login Kit · <code>user.info.basic</code></td><td>Shows the connected account's display name, so the owner can confirm videos go to the right account.</td></tr>
+<tr><td>Content Posting API · <code>video.upload</code></td><td>Uploads the channel's own videos to the account's inbox as drafts.</td></tr>
+</table>
+
+<h2>Privacy and data</h2>
+<p>The access token is stored only in a private file on the owner's computer and is sent only to TikTok. The app does not collect any data about viewers or other TikTok users. Full details are in the <a href="/privacy-policy/">Privacy Policy</a> and <a href="/terms-of-service/">Terms of Service</a>.</p>
+
+<h2>About the channel</h2>
+<p>Know Body Knew makes short, easy videos about everyday body signals: why feet smell, why legs fall asleep, why eyes get tired at a screen. Videos are general health information, not medical advice. Watch them on <a href="https://www.youtube.com/channel/UCR349ha3A9rPGEi6tbRR9kQ" rel="noopener">YouTube</a> and <a href="https://www.tiktok.com/@knowbodyknew" rel="noopener">TikTok</a>.</p>
+
+<h2>Contact</h2>
+<p>Questions about the app can be sent as a message to Know Body Knew on <a href="https://www.tiktok.com/@knowbodyknew" rel="noopener">TikTok</a> or <a href="https://www.youtube.com/channel/UCR349ha3A9rPGEi6tbRR9kQ" rel="noopener">YouTube</a>.</p>
+
+</main>
+
+<footer><div class="wrap">
+<nav><a href="/">Know Body Knew home</a><a href="/terms-of-service/">Terms of Service</a><a href="/privacy-policy/">Privacy Policy</a></nav>
+<p>© 2027 Know Body Knew</p>
+</div></footer>
+</body>
+</html>
